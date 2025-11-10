@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            background-color: yellow;
+            height: 60vh;
+            border: 2px solid green;
+            margin: 50px;
+
+            div {
+                background-color: antiquewhite;
+                width: 15%;
+                height: 20vh;
+                text-align: center;
+                border: 2px solid black;
+            }
+        }
+
+        .main1 {
+            display: flex;
+        }
+
+        .main2 {
+            display: flex;
+            flex-wrap: nowrap;
+        }
+
+        .main3 {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .main4 {
+            display: flex;
+            flex-wrap: wrap-reverse;
+        }
+
+        .main5 {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .main6 {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main7 {
+            display: flex;
+            flex-direction: column-reverse;
+        }
+
+        .main8 {
+            display: flex;
+            flex-direction: row-reverse;
+        }
+
+        .main9 {
+            display: flex;
+            flex-flow: row wrap;
+        }
+
+        .main10 {
+            display: flex;
+            flex-flow: wrap-reverse;
+        }
+
+        .main11 {
+            display: flex;
+            flex-flow: row nowrap;
+        }
+
+        .main12 {
+            display: flex;
+            flex-flow: column wrap;
+        }
+
+        .main13 {
+            display: flex;
+            flex-flow: column wrap-reverse;
+        }
+
+        .main14 {
+            display: flex;
+            flex-flow: column nowrap;
+        }
+
+        .main15 {
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .main16 {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .main17 {
+            display: flex;
+            justify-content: center;
+        }
+
+        .main18 {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .main19 {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .main20 {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .main21 {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .main22 {
+            display: flex;
+            align-items: flex-end;
+        }
+
+        .main23 {
+            display: flex;
+            align-items: center;
+        }
+
+        .main24 {
+            display: flex;
+            align-content: stretch;
+        }
+
+        .main25 {
+            display: flex;
+            align-content: space-between;
+        }
+
+        .main26 {
+            display: flex;
+            align-content: space-around;
+
+        }
+
+        .main27 {
+            display: flex;
+            align-content: space-evenly;
+
+        }
+
+        .main28 {
+            display: flex;
+
+            &&:nth-of-type(2) {
+
+                flex-basis: 99px;
+            }
+
+        }
+
+        .main29 {
+            display: flex;
+
+            &&:nth-of-type(2) {
+
+                flex-grow: 50px;
+            }
+
+            &&:nth-of-type(2) {
+
+                flex-basis: 90px;
+            }
+
+        }
+
+        .main30 {
+            display: flex;
+            flex-shrink: 3;
+
+        }
+
+        .main31 {
+            display: flex;
+            order: 2;
+
+        }
+
+        .main32 {
+            display: flex;
+            align-self: flex-start;
+
+        }
+
+        .main33 {
+            display: flex;
+            align-self: center;
+
+        }
+
+        .main34 {
+            display: flex;
+            align-self: stretch;
+
+        }
+
+        .main35 {
+            display: flex;
+            align-self: baseline;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main main1">
+        <div>1 display: flex</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+    </div>
+
+    <div class="main main2">
+        <div>1 flex-wrap: nowrap; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+    </div>
+
+    <div class="main main3">
+        <div>1 flex-wrap:wrap; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+    </div>
+
+    <div class="main main4">
+        <div>1 flex-wrap: wrap-reverse; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+
+    </div>
+    <div class="main main5">
+        <div>1 flex-direction: row; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+
+    <div class="main main6">
+        <div>1 flex-direction:column; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+
+    <div class="main main7">
+        <div>1 flex-direction:column-reverse; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+    <div class="main main8">
+        <div>1 flex-direction: row-reverse; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+    <div class="main main9">
+        <div>1 flex-flow: row wrap; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+
+    <div class="main main10">
+        <div>1 flex-flow: wrap-row; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+
+    <div class="main main11">
+        <div>1 flex-flow:row nowrap; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+
+    <div class="main main12">
+        <div>1 flex-flow:column wrap; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+
+
+    <div class="main main13">
+        <div>1 flex-flow:column wrap-reverse; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+
+
+    <div class="main main14">
+        <div>1 flex-flow:column nowrap; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <!-- <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+
+    <!-- justify-content -->
+    <div class="main main15">
+        <div>1 justify-content:flex-start </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+    <div class="main main16">
+        <div>1 justify-content:flex-end </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+    <div class="main main17">
+        <div>1 justify-content:center </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+    <div class="main main18">
+        <div>1 justify-content:space-between </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+    <div class="main main19">
+        <div>1 justify-content:space-arround </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+    <div class="main main20">
+        <div>1 justify-content:space-evenly </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+    <div class="main main21">
+        <div>1 align-items: flex-start; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+    <div class="main main22">
+        <div>1 align-items: flex-end; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+    <div class="main main23">
+        <div>1 align-items: center; </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div> -->
+
+    </div>
+
+    <div class="main main24">
+        <div>1 align-content:stretch;</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+    </div>
+
+    <div class="main main25">
+        <div>1 align-content:space-between;</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+
+    </div>
+
+    <div class="main main26">
+        <div>1 align-content:space-around;</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+
+    </div>
+
+    <div class="main main27">
+        <div>1 align-content:space-evenly;</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div>
+        <div>11</div>
+        <div>12</div>
+        <div>13</div>
+
+
+    </div>
+
+    <div class="main main28">
+        <div>1 </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+
+
+    </div>
+
+    <div class="main main29">
+        <div>1 </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+
+
+    </div>
+
+    <div class="main main30">
+        <div>1 </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+
+
+    </div>
+
+
+    <div class="main main31">
+        <div>1 </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+
+
+    </div>
+
+
+    <div class="main main32">
+        <div>1 </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+
+
+    </div>
+
+
+    <div class="main main33">
+        <div>1 </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+
+
+    </div>
+
+
+    <div class="main main34">
+        <div>1 </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+
+
+    </div>
+
+
+    <div class="main main35">
+        <div>1 </div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+
+
+
+    </div>
+
+
+
+
+</body>
+
+</html>

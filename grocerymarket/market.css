@@ -1,0 +1,168 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    width: 100%;
+
+}
+
+.main1 {
+    width: 20%;
+    border: 2px solid rgb(97, 97, 97);
+    padding: 10px;
+    box-sizing: border-box;
+cursor: pointer;
+
+    float: left;
+
+    #p1 {
+        color: green;
+    }
+}
+
+
+
+.main2 {
+   
+
+    width: 80%;
+    display: inline-block;
+    
+
+
+    .mainheader {
+        background-color: silver;
+        padding: 10px;
+
+        .mainheader2 {
+
+            float: right;
+
+        }
+
+        .mainheader1 input {
+            padding: 10px;
+            width: 20%;
+            border-radius: 5px;
+            border: none;
+           
+        }
+    }
+
+
+}
+
+.poster2{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.page {
+
+
+    padding: 20px;
+
+
+    .found1 {
+        float: right;
+        padding: 5px;
+    }
+
+    select {
+
+        padding: 5px;
+        width: 90px;
+        border-radius: 5px;
+
+    }
+}
+
+
+
+
+.product {
+    /* margin: 20px; */
+    margin-left: 45px;
+    margin-top: 10px;
+
+    width: 20%;
+    border: 1px solid rgb(187, 187, 187);
+    border-radius: 5px;
+    overflow: hidden;
+    align-items: center;
+    text-align: center;
+    display: inline-block;
+    
+
+    #p2 {
+        background-color: red;
+        color: white;
+        width: 30px;
+        margin: 10px;
+        padding: 5px;
+        border-radius: 2px;
+    }
+
+}
+
+.text {
+    text-align: left;
+    line-height: 0;
+    padding: 15px;
+}
+
+
+
+
+.posterh {
+    a {
+        display: block;
+        padding: 5px;
+    }
+
+
+    a:hover {
+        background-color: #001e2b;
+        color: white;
+        border-radius: 5px;
+        border: none;
+        padding: 5px;
+        cursor: pointer;
+
+    }
+}
+
+.rate {
+
+
+
+    .price {
+        float: left;
+      padding-top: 20px;
+        font-size: 20px;
+    }
+
+    .btn {
+        float: right;
+         
+        background-color: green;
+        color: white;
+        border-radius: 2px;
+        padding: 5px 10px 5px 10px;
+        
+        border: none;
+        margin:10px
+    }
+
+
+}
+
+.imga{
+    img{
+        /* width: 135px; */
+         width: 100%;
+    height: 180px;
+    /* object-fit: cover; */
+    }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> linear-gradien</title>
+</head>
+<style>
+body{
+    border: 5px solid black;
+}
+    .img{
+        background-image: url(https://picjumbo.com/wp-content/uploads/beautiful-nature-scenery-free-photo-2210x1473.jpg);
+        height: 40vh;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+.p{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    opacity: 0.60;
+}
+
+    .c1{
+        background-image: linear-gradient(to left, pink,red,orange);
+        height: 30vh;
+        color: white;
+    }
+
+    .c2{
+        background-image: radial-gradient(#295196,#295196 );
+        height: 30vh;
+        color: white;
+    }
+    
+    .c4{
+        background-image: conic-gradient(from 900deg, yellow 5%,rgb(255, 94, 0)20%,rgb(255, 0, 106),blue);
+         height: 30vh;
+         color: white;
+    }
+    .c5{
+        border: 5px solid yellow;
+    }
+
+    .c7 {
+        text-align: center;
+        font-weight: bold;
+        padding: 20px;
+        font-size: 20px;
+
+        .c8{
+         font-weight: normal;
+        }
+    }
+    
+</style>
+<body>
+    <div class="img">
+        <div class="p">Welcome to the Parallax World</div>
+    </div>
+    <div class="c1"> linear-gradient</div>
+    <div class="c2">radial-gradient</div>
+ <div class="c3" ></div>
+ <div class="c4">conic-gradient</div>
+ <div class="c5">
+    <p>This block uses two  classes: <b> text-block</b> and <b> highlight</b></p>
+ </div>
+    <div class="c7">
+        Parent Box Heading
+       <p class="c8">This paragraph is a child element styled inside the parent </p>
+    </div>
+ </div>
+
+
+</body>
+</html>

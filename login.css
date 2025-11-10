@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f8f8f8;
+}
+.login-container {
+    background: white(226, 216, 216);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 300px;
+
+}
+h2 {
+    margin-bottom: 20px;
+}
+.inputgroup {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.flag {
+    width: 24px;
+    height: auto;
+    margin-right: 10px;
+}
+input {
+    border: none;
+    outline: none;
+    flex: 1;
+}
+.otp-button, .email-button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.otp-button {
+    background-color: #ff6f1c;
+    color: white;
+    margin-bottom: 10px;
+}
+.email-button {
+    background-color: #f1f1f1;
+    color: black;
+}
+.divider {
+    margin: 10px 0;
+    position: relative;
+    text-align: center;
+}
+.divider::before, .divider::after {
+    content: "";
+    position: absolute;
+    width: 40%;
+    height: 1px;
+    background: #ccc;
+    top: 50%;
+}
+.divider::before {
+    left: 0;
+}
+.divider::after {
+    right: 0;
+}
+.google img {
+    width: 40px;
+    cursor: pointer;
+    margin: 10px 10px;
+   
+}
+p {
+    margin-top: 0px;
+}
+a {
+    color: #f05310;
+    text-decoration: none;
+}

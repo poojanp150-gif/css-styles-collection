@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article page</title>
+    <style>
+        body{
+            background-color: silver;
+        }
+        .main h2{
+            /* background-color: silver; */
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h2::first-letter{
+            font-size: xxx-large;
+            color: red;
+           
+        }
+        .article1 , .article2{
+            border: 1px solid #d1d1d1;
+            border-radius: 5px;
+             margin: 20px;
+             padding: 10px;
+             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        }
+
+        #p1{
+            background-color: rgb(192, 192, 37);
+            border-left: 5px solid  red;
+            font-style: italic;
+            padding-left:5px;
+        }
+
+        #p2{
+            background-color: burlywood;
+            font-weight: bolder;
+            transition:  2s ;
+        }
+        #p2:hover{
+            border-radius: 5px;
+            border: 7px solid #afe1f1 ;
+
+        }
+        #p2 #p4::selection{
+            background-color: #AFE1AF;
+            color: black;
+            
+        }
+
+        .article2 :nth-child(3){
+                 background-color: rgb(192, 192, 37);
+            border-left: 5px solid  red;
+            font-style: italic;
+            padding-left:5px;
+            }
+       .article2 :last-child{
+         background-color: burlywood;
+            font-weight: bolder;
+            transition:  2s ;
+            
+            &&:last-child:hover{
+ 
+            border: 7px solid #afe1f1 ;
+            }
+       }
+
+    </style>
+</head>
+<body>
+
+    <div class="main">
+        <div class="article1">
+                  <h2>Article 1: Introduction To CSS</h2>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, alias. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Animi, accusamus!</p>
+                <p id="p1">Lorem ipsum dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste, placeat. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corrupti, vel?</p>
+                   <p id="p2">Lorem, ipsum dolor sit amet consectetur adipisicing.</p>
+            </div>
+         <div class="article2">
+                  <h2>Article 1: Understanding Box Model</h2>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, alias. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Animi, accusamus!</p>
+                <p id="p3">Lorem ipsum dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste, placeat. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corrupti, vel?</p>
+                   <p id="p4">Lorem, ipsum dolor sit amet consectetur adipisicing.</p>
+            </div>
+        <div class="article1">
+                  <h2>Article 3: Introduction To CSS</h2>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, alias. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Animi, accusamus!</p>
+                <p >Lorem ipsum dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste, placeat. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corrupti, vel?</p>
+                   <p>Lorem, ipsum dolor sit amet consectetur adipisicing.</p>
+            </div>
+    </div>
+    
+</body>
+</html>
